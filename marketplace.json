@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cfo-agency-marketplace",
+  "description": "Kleiner Einzel-Marketplace: CFO Agency",
+  "owner": {
+    "name": "Your Organization"
+  },
+  "plugins": [
+    {
+      "name": "cfo-agency",
+      "description": "FP&A, Liquiditätsplanung, Forecasts, Agentur-KPIs und Profitabilitätsanalyse für eine Digitalagentur.",
+      "source": "./plugins/cfo-agency"
+    }
+  ]
+}
